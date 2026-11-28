@@ -59,7 +59,7 @@ Tujuan     : Menjadi full-stack web developer
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=cerli123&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&hide_rank=false&rank_icon=github" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=cerli123&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&rank_icon=github" alt="stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cerli123&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" alt="top langs" />
 
 <br>
@@ -68,7 +68,7 @@ Tujuan     : Menjadi full-stack web developer
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cerli123&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Grafik%20Kontribusi" alt="activity graph" />
+<img src="https://ghchart.rshah.org/1f6feb/cerli123" alt="Grafik kontribusi cerli123" width="85%" />
 
 </div>
 
@@ -79,7 +79,10 @@ Tujuan     : Menjadi full-stack web developer
 <div align="center">
 
 <a href="https://github.com/cerli123">
-  <img src="https://img.shields.io/badge/GitHub-cerli123-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="github" />
+  <img src="https://img.shields.io/badge/GitHub-cerli123-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="mailto:spriupri@gmail.com">
+  <img src="https://img.shields.io/badge/Email-spriupri%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br><br>
