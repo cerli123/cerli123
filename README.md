@@ -47,7 +47,7 @@ Tujuan     : Menjadi full-stack web developer
 <a href="https://github.com/cerli123/KopiLuwak">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=cerli123&repo=KopiLuwak&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" alt="KopiLuwak" />
 </a>
-<a href="https://github.com/cerli123/coba-git-yuss">
+<a href="https://github.com/cerli123/clipshop">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=cerli123&repo=coba-git-yuss&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" alt="coba-git-yuss" />
 </a>
 
