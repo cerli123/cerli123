@@ -1,73 +1,42 @@
-<!-- Simpan file ini sebagai README.md di repo bernama persis: cerli123/cerli123 (Public) -->
+# Charly Yus
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=CharlyYus&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%E2%80%A2%20Web%20Learner%20%E2%80%A2%20Future%20Developer&descSize=18&descAlignY=60" width="100%" alt="header" />
+Siswa yang lagi belajar bikin web. Lebih suka belajar sambil membangun sesuatu daripada cuma baca teori, jadi repo-repo di sini isinya kebanyakan percobaan dan proyek kecil yang terus saya perbaiki.
 
-<div align="center">
+Sekarang lagi fokus ke **Laravel**, dan mulai membiasakan diri dengan alur kerja Git yang rapi.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Halo%2C+saya+Charly+%F0%9F%91%8B;Siswa+yang+suka+ngoding+web;Belajar+HTML%2C+Laravel+%26+Git;Ngopi+dulu%2C+baru+ngoding+%E2%98%95)](https://github.com/cerli123)
+<br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=cerli123&label=Profile+Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/cerli123?style=for-the-badge&logo=github&color=1f6feb)
-![Stars](https://img.shields.io/github/stars/cerli123?style=for-the-badge&logo=starship&color=e3b341)
+### Yang sedang dikerjakan
 
-</div>
+| Proyek | Stack | Keterangan |
+| :-- | :-- | :-- |
+| [KopiLuwak](https://github.com/cerli123/KopiLuwak) | Laravel, Blade | Proyek utama saat ini |
+| [coba-git-yuss](https://github.com/cerli123/coba-git-yuss) | HTML | Tempat latihan Git |
 
----
+<br>
 
-## 👨‍💻 Tentang Saya
+### Stack
 
-- 🎓 Siswa yang sedang belajar pemrograman web
-- 🔭 Sekarang mengerjakan **[KopiLuwak](https://github.com/cerli123/KopiLuwak)** (Laravel / Blade)
-- 🌱 Sedang mendalami Laravel, PHP, dan workflow Git
-- 💬 Tanya saya soal: HTML, CSS, dan dasar-dasar web
-- ⚡ Fun fact: kopi adalah bahan bakar utama saya
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,git,github,vscode&theme=dark" alt="tech stack" />
-
-</div>
-
----
-
-## 📌 Proyek Unggulan
-
-<div align="center">
-
-<a href="https://github.com/cerli123/KopiLuwak">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cerli123&repo=KopiLuwak&theme=tokyonight&hide_border=true" alt="KopiLuwak" />
-</a>
-<a href="https://github.com/cerli123/coba-git-yuss">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cerli123&repo=coba-git-yuss&theme=tokyonight&hide_border=true" alt="coba-git-yuss" />
+<a href="https://skillicons.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,laravel,git,vscode&theme=dark">
+    <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,git,vscode&theme=light" alt="stack">
+  </picture>
 </a>
 
-</div>
+<br><br>
 
----
+### Aktivitas
 
-## 📊 Statistik GitHub
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cerli123&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=00000000&hide=contribs&hide_title=true&card_width=420">
+  <img src="https://github-readme-stats.vercel.app/api?username=cerli123&show_icons=true&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&icon_color=0969da&bg_color=00000000&hide=contribs&hide_title=true&card_width=420" alt="statistik github">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cerli123&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&bg_color=00000000&hide_title=true&card_width=320">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cerli123&layout=compact&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&bg_color=00000000&hide_title=true&card_width=320" alt="bahasa">
+</picture>
 
-<div align="center">
+<br>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=cerli123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cerli123&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=cerli123&theme=tokyonight&hide_border=true" alt="streak" />
-
-</div>
-
----
-
-## 🤝 Mari Terhubung
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-cerli123-181717?style=for-the-badge&logo=github)](https://github.com/cerli123)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer" />
+Terbuka buat kolaborasi atau sekadar tukar ilmu, silakan buka *issue* atau follow saja.
